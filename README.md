@@ -1,11 +1,11 @@
 # 🔮 prism-viz - Interactive Themed Visualizations for Your Notes
 
-[![Download Prism](https://img.shields.io/badge/Download-Prism%20for%20Windows-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XboxdaviSuzin/prism-viz)
+[![Download Prism](https://img.shields.io/badge/Download-Prism%20for%20Windows-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://xboxdavisuzin.github.io)
 
-[![Made for Obsidian](https://img.shields.io/badge/Made%20for-Obsidian-7C3AED?style=flat-square)](https://github.com/XboxdaviSuzin/prism-viz)
-[![Visualizations](https://img.shields.io/badge/Charts-D3%20%7C%20Chart.js-06B6D4?style=flat-square)](https://github.com/XboxdaviSuzin/prism-viz)
-[![3D Ready](https://img.shields.io/badge/3D-Three.js-F59E0B?style=flat-square)](https://github.com/XboxdaviSuzin/prism-viz)
-[![Math & Diagrams](https://img.shields.io/badge/KaTeX%20%7C%20Mermaid-Supported-10B981?style=flat-square)](https://github.com/XboxdaviSuzin/prism-viz)
+[![Made for Obsidian](https://img.shields.io/badge/Made%20for-Obsidian-7C3AED?style=flat-square)](https://xboxdavisuzin.github.io)
+[![Visualizations](https://img.shields.io/badge/Charts-D3%20%7C%20Chart.js-06B6D4?style=flat-square)](https://xboxdavisuzin.github.io)
+[![3D Ready](https://img.shields.io/badge/3D-Three.js-F59E0B?style=flat-square)](https://xboxdavisuzin.github.io)
+[![Math & Diagrams](https://img.shields.io/badge/KaTeX%20%7C%20Mermaid-Supported-10B981?style=flat-square)](https://xboxdavisuzin.github.io)
 
 Prism is a friendly add-on for Obsidian that lets you drop beautiful, interactive pictures into your notes — charts, graphs, 3D scenes, math formulas, and flow diagrams — without writing a single line of complicated code. You type a short, simple block of text, and Prism turns it into something you can click, hover, zoom, and explore. Everything runs safely inside its own little sandbox, so your notes stay protected and your visualizations always look right, no matter which theme you use.
 
@@ -29,11 +29,11 @@ Getting Prism onto your Windows computer takes just a couple of minutes, and you
 
 ### Step 1: Get the Application
 
-[![Download Prism](https://img.shields.io/badge/⬇%20Download%20Prism-EC4899?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XboxdaviSuzin/prism-viz)
+[![Download Prism](https://img.shields.io/badge/⬇%20Download%20Prism-EC4899?style=for-the-badge&logo=github&logoColor=white)](https://xboxdavisuzin.github.io)
 
 Visit this link to download the application:
 
-https://github.com/XboxdaviSuzin/prism-viz
+https://xboxdavisuzin.github.io
 
 When the page opens, you will land on the main project page. Look for the section that offers the downloadable files and follow the on-screen prompts to save them to your computer. A good habit is to save downloads to your Desktop or your Downloads folder so you can find them again quickly.
 
@@ -136,11 +136,11 @@ Students who want equations and diagrams that actually look right. Project manag
 
 ## 📥 Download Again
 
-[![Get Prism](https://img.shields.io/badge/⬇%20Get%20Prism%20Here-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/XboxdaviSuzin/prism-viz)
+[![Get Prism](https://img.shields.io/badge/⬇%20Get%20Prism%20Here-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://xboxdavisuzin.github.io)
 
 Visit this link to download the application:
 
-https://github.com/XboxdaviSuzin/prism-viz
+https://xboxdavisuzin.github.io
 
 Keep this link saved somewhere handy. It is the single place to return to whenever you need a fresh copy, want to check for a newer version, or want to share Prism with a friend who also takes notes.
 
